@@ -1,9 +1,11 @@
 ---
-title: Car Price Prediction
-emoji: 📊
-colorFrom: indigo
-colorTo: indigo
-sdk: docker
+title: MLmodels
+emoji: 🐠
+colorFrom: pink
+colorTo: purple
+sdk: gradio
+sdk_version: 5.38.1
+app_file: app.py
 pinned: false
 ---
 
